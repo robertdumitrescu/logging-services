@@ -50,6 +50,6 @@
     "prettier": "2.0.5",
     "sinon": "9.0.2",
     "sinon-chai": "3.5.0",
-    "telejson": "4.0.0"
+    "telejson": "6.0.0"
   }
 }
